@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a0b0e">
+    <meta name="description" content="Privacy information for the UniRemote: Universal TV mobile app.">
+    <title>Privacy Policy | UniRemote</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #0a0b0e;
+        color: #f5f6fa;
+        line-height: 1.65;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      main { width: min(100% - 32px, 820px); margin: 0 auto; padding: 48px 0 64px; }
+      header, section { margin-bottom: 30px; }
+      h1, h2 { line-height: 1.2; }
+      h1 { margin: 8px 0; font-size: clamp(2rem, 7vw, 3rem); }
+      h2 { margin: 0 0 10px; font-size: 1.25rem; color: #e5c158; }
+      p, li { color: #c1c4cf; }
+      a { color: #e5c158; }
+      .brand { color: #00e5ff; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+      .updated { color: #8e92a4; font-size: .9rem; }
+      .notice { padding: 16px; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; background: #14161d; }
+      footer { border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; color: #8e92a4; font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">UniRemote: Universal TV</div>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: December 1, 2026</p>
+        <p>This policy explains how the UniRemote mobile app handles information when you use it to discover and control compatible TVs, cast selected media, or use optional purchases and advertising.</p>
+      </header>
+
+      <section class="notice">
+        <strong>In short</strong>
+        <p>UniRemote has no app account or UniRemote-operated backend. TV discovery and control are designed to work over your local network. Information needed for optional third-party services—such as app-store purchases, Google Cast, or advertising—may be processed by those providers under their own privacy terms.</p>
+      </section>
+
+      <section>
+        <h2>Information used on your device</h2>
+        <ul>
+          <li><strong>TV and network details:</strong> when you scan or connect, the app uses local-network addresses, TV names, brands, models, and supported service details to find or communicate with your selected TV. The last connected TV can be saved on your device for reconnection.</li>
+          <li><strong>Pairing data and preferences:</strong> the app stores TV pairing tokens and settings on your device. The Android TV client identity is kept in the operating system's secure credential storage; the paired TV's public key and other app preferences are stored in app storage.</li>
+          <li><strong>Free-trial eligibility:</strong> to prevent repeated seven-day trials after reinstalling, the app reads Android ID or Apple's identifier for vendor and stores that identifier with the trial start timestamp in app storage and secure credential storage. This check is performed locally; UniRemote does not transmit this identifier or trial record to its servers. Android Auto Backup may preserve app data across reinstallations.</li>
+          <li><strong>Selected media:</strong> if you choose a photo or video to cast, the app stages a temporary copy in its private app storage and serves it to the selected TV over your local Wi-Fi. The copy is removed when the casting session is stopped. UniRemote does not upload the selected media to a UniRemote server.</li>
+          <li><strong>Review prompt state:</strong> a small local counter and flag prevent repeated requests for an in-app review. The operating system or app store controls whether a review prompt is shown.</li>
+        </ul>
+        <p>These items remain on the device until replaced, removed by the app, or erased when app data is cleared or the app is uninstalled. Secure credential storage and operating-system backups may preserve some records across reinstallations. The trial identifier and timestamp are used only to enforce the one-time trial on that device.</p>
+      </section>
+
+      <section>
+        <h2>Permissions and local network access</h2>
+        <p>UniRemote requests local-network access to discover and communicate with TVs on your Wi-Fi, access to the photo library when you choose media to cast, and network access needed by its TV protocols and optional services. Haptic feedback uses the device's vibration hardware and can be disabled in Settings.</p>
+        <p>Discovery sends TV-service queries on the current local network. Control commands and selected media are sent to the TV or receiver you choose. Anyone with access to the same network or receiving device may be able to observe or access local traffic depending on the TV protocol and network security. Use UniRemote on a trusted network.</p>
+      </section>
+
+      <section>
+        <h2>Third-party services</h2>
+        <p>Depending on the feature and app configuration, UniRemote may use these providers:</p>
+        <ul>
+          <li><strong>Apple App Store or Google Play:</strong> processes payments and subscription management. UniRemote does not receive your full payment-card details.</li>
+          <li><strong>RevenueCat:</strong> supports in-app purchase and entitlement handling when store credentials are configured. It may process app-instance, purchase, and transaction-related information needed to provide that service. See <a href="https://www.revenuecat.com/privacy/">RevenueCat's Privacy Policy</a>.</li>
+          <li><strong>Google Mobile Ads:</strong> the app requests non-personalized banner ads. When ads are enabled and configured, Google may process ad-request, app, and device information to provide and measure ads. Development builds use Google's test ads. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+          <li><strong>Google Cast:</strong> if you use a Cast receiver, the Google Cast SDK handles receiver discovery and playback. The receiver receives the media URL and metadata necessary to play the selected item.</li>
+        </ul>
+        <p>Provider availability and data handling can vary by platform, region, account settings, and app configuration. Review each provider's current privacy information for details about its processing and controls.</p>
+      </section>
+
+      <section>
+        <h2>Analytics, sale, and sharing</h2>
+        <p>UniRemote does not operate a user-account service, app backend, or first-party analytics service, and does not sell personal information. The app does not send local TV-discovery results or the selected media file to a UniRemote-operated server. Data is shared with the TV/receiver you choose and with third-party providers only as needed for features you use, as described above.</p>
+      </section>
+
+      <section>
+        <h2>Children and your choices</h2>
+        <p>UniRemote is a general-purpose utility and does not knowingly collect personal information through a UniRemote account system. You can deny local-network or photo-library access in your device settings; related discovery or casting features will then be unavailable. You can also disable haptic feedback in the app's Settings.</p>
+      </section>
+
+      <section>
+        <h2>Changes and contact</h2>
+        <p>This policy may be updated when the app or its service providers change. The latest version will be published at this address. For privacy questions, contact <a href="mailto:support@uniremote.app?subject=UniRemote%20privacy%20question">support@uniremote.app</a>.</p>
+      </section>
+
+      <footer>
+        <a href="./terms-of-use.html">Terms of Use</a> ·
+        <a href="./support.html">Support</a>
+      </footer>
+    </main>
+  </body>
+</html>
